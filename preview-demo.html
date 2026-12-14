@@ -187,7 +187,7 @@ const RPC={
  admin_summary:()=>({merchants_balance:4820,couriers_balance:640,commission_month:1150,payments_review:3,payouts_open:2,refunds_pending:0,stores_pending:2,couriers_pending:1}),
  ensure_platform_store:()=>'s4',open_my_store:()=>'s9'}
 /* ===== preview build only: sample data + direct role entry. The real app (index.html) talks to Supabase ===== */
-const DEMO_EMAIL={customer:'ahmad@example.com',merchant:'asil@example.com',courier:'samer@example.com',admin:'ahmad3nono@gmail.com'}
+const DEMO_EMAIL={customer:'ahmad@example.com',merchant:'asil@example.com',courier:'samer@example.com',admin:'admin@example.com'}
 const DEMO_UID={customer:U.c,merchant:U.m,courier:U.k,admin:U.a}
 let DEMO_ROLE=(()=>{try{return localStorage.getItem('hook_demo_role')||'guest'}catch(e){return 'guest'}})()
 window.__ROLE=DEMO_ROLE

@@ -53,7 +53,7 @@
 
 | الاسم | الدور |
 |---|---|
-| أحمد | قائد المجموعة |
+| أحمد النونو | قائد المجموعة |
 | لؤي عكاشة | عضو |
 | ملك أبو سلطان | عضو |
 
@@ -66,7 +66,7 @@
 <details>
 <summary><b>English</b></summary>
 
-**Hook** is an Arabic, right-to-left multi-vendor marketplace for the Gaza Strip, built as the graduation project of Group G02 (Ahmad, Louay Akasha, Malak Abu Sultan). One app serves four roles: customer, merchant, courier and admin. Customers pay up front with the Jawwal Pay wallet, couriers bid on delivery price and time, and all pricing, offers and commission are computed on the server with Row Level Security on every table.
+**Hook** is an Arabic, right-to-left multi-vendor marketplace for the Gaza Strip, built as the graduation project of Group G02 (Ahmad Al-Nono, Louay Akasha, Malak Abu Sultan). One app serves four roles: customer, merchant, courier and admin. Customers pay up front with the Jawwal Pay wallet, couriers bid on delivery price and time, and all pricing, offers and commission are computed on the server with Row Level Security on every table.
 
 Stack: vanilla HTML/CSS/JS frontend, Supabase (PostgreSQL, Auth, Storage, Realtime, Edge Functions), hosted on Netlify. Open `preview-demo.html` for an offline demo, or apply `supabase/migrations` in order to rebuild the database.
 
