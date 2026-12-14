@@ -24,6 +24,20 @@
 
 <img src="docs/roles.svg" alt="الزبون، التاجر، السائق، المدير" width="100%"/>
 
+## من داخل التطبيق
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/login.png" width="160"/><br/><b>الدخول</b></td>
+    <td align="center"><img src="docs/screenshots/customer.png" width="160"/><br/><b>الزبون</b></td>
+    <td align="center"><img src="docs/screenshots/merchant.png" width="160"/><br/><b>التاجر</b></td>
+    <td align="center"><img src="docs/screenshots/courier.png" width="160"/><br/><b>السائق</b></td>
+    <td align="center"><img src="docs/screenshots/admin.png" width="160"/><br/><b>المدير</b></td>
+  </tr>
+</table>
+
+<sub>الصور من نسخة المعاينة ببيانات تجريبية.</sub>
+
 ## أهم المميزات
 
 | | |
