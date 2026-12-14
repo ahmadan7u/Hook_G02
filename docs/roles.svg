@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <style>
+    .t{font-family:Segoe UI, Tahoma, Arial, sans-serif;font-weight:700;font-size:26px;fill:#0E1B3D}
+    .s{font-family:Segoe UI, Tahoma, Arial, sans-serif;font-size:17px;fill:#5F6D8C}
+  </style>
+  <g>
+    <rect x="10" y="10" width="275" height="210" rx="20" fill="#F3F5FA" stroke="#E1E6F2" stroke-width="2"/>
+    <circle cx="147" cy="68" r="34" fill="#2F55C8"/>
+    <path d="M131 58h6l5 20h14l4-14h-20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="144" cy="84" r="3" fill="#fff"/><circle cx="155" cy="84" r="3" fill="#fff"/>
+    <text x="147" y="140" text-anchor="middle" class="t">الزبون</text>
+    <text x="147" y="172" text-anchor="middle" class="s">يتصفح، يطلب، ويدفع مسبقاً</text>
+    <text x="147" y="196" text-anchor="middle" class="s">ويتابع طلبه لحظة بلحظة</text>
+  </g>
+  <g transform="translate(298 0)">
+    <rect x="10" y="10" width="275" height="210" rx="20" fill="#F3F5FA" stroke="#E1E6F2" stroke-width="2"/>
+    <circle cx="147" cy="68" r="34" fill="#F5A524"/>
+    <path d="M129 62l6-12h24l6 12zM131 62v20h32v-20" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+    <text x="147" y="140" text-anchor="middle" class="t">التاجر</text>
+    <text x="147" y="172" text-anchor="middle" class="s">متجره ومنتجاته وعروضه</text>
+    <text x="147" y="196" text-anchor="middle" class="s">وإدارة الطلبات خطوة بخطوة</text>
+  </g>
+  <g transform="translate(596 0)">
+    <rect x="10" y="10" width="275" height="210" rx="20" fill="#F3F5FA" stroke="#E1E6F2" stroke-width="2"/>
+    <circle cx="147" cy="68" r="34" fill="#1B3A8C"/>
+    <circle cx="133" cy="80" r="7" fill="none" stroke="#fff" stroke-width="4"/><circle cx="163" cy="80" r="7" fill="none" stroke="#fff" stroke-width="4"/>
+    <path d="M133 80l10-20h10l10 20M143 60h-6" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="147" y="140" text-anchor="middle" class="t">السائق</text>
+    <text x="147" y="172" text-anchor="middle" class="s">يقدّم عرض سعر ووقت</text>
+    <text x="147" y="196" text-anchor="middle" class="s">ويتابع أرباحه كرصيد</text>
+  </g>
+  <g transform="translate(894 0)">
+    <rect x="10" y="10" width="275" height="210" rx="20" fill="#F3F5FA" stroke="#E1E6F2" stroke-width="2"/>
+    <circle cx="147" cy="68" r="34" fill="#0E1B3D"/>
+    <path d="M147 48l16 7v11c0 10-7 17-16 20c-9-3-16-10-16-20v-11z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+    <text x="147" y="140" text-anchor="middle" class="t">المدير</text>
+    <text x="147" y="172" text-anchor="middle" class="s">يعتمد الدفعات والمتاجر</text>
+    <text x="147" y="196" text-anchor="middle" class="s">ويرد على الدعم الفني</text>
+  </g>
+</svg>
