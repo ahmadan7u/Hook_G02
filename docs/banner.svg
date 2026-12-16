@@ -1,10 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <rect width="1200" height="300" rx="16" fill="#0E1B3D"/>
   <rect x="0" y="292" width="1200" height="8" fill="#F5A524"/>
-  <g transform="translate(1030 70) scale(5)">
-    <path d="M21 5V18.5C21 22.6 17.6 26 13.5 26C9.4 26 6 22.6 6 18.5V16.5" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-    <circle cx="21" cy="5" r="2.2" fill="#9EC5FF"/>
+  <g transform="translate(993 42) scale(1.8)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 13V33C60 41.5 54 47 46.5 47C39.5 47 35 42 35 35.5" stroke="#ffffff" stroke-width="7"/>
+    <g transform="rotate(-4 52 70)">
+      <path d="M28 66L39 48H63L74 66" stroke="#ffffff" stroke-width="5.95"/>
+      <line x1="10" y1="66" x2="94" y2="66" stroke="#ffffff" stroke-width="7"/>
+      <path d="M15 66L22 103C23 108.5 27 112 32.5 112H71.5C77 112 81 108.5 82 103L89 66" stroke="#ffffff" stroke-width="7"/>
+      <line x1="40" y1="79" x2="41.5" y2="99" stroke="#ffffff" stroke-width="5.25"/>
+      <line x1="64" y1="79" x2="62.5" y2="99" stroke="#ffffff" stroke-width="5.25"/>
+    </g>
+    <circle cx="60" cy="8" r="6.5" fill="#F5A524" stroke="none"/>
   </g>
-  <text x="1000" y="150" text-anchor="end" font-family="IBM Plex Sans Arabic, Segoe UI, Tahoma, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff">هوك · Hook</text>
-  <text x="1000" y="210" text-anchor="end" font-family="IBM Plex Sans Arabic, Segoe UI, Tahoma, Arial, sans-serif" font-size="30" fill="#DCE7FF">سوق إلكتروني متعدد التجار لقطاع غزة</text>
+  <text x="960" y="150" text-anchor="end" font-family="IBM Plex Sans Arabic, Segoe UI, Tahoma, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff">هوك · Hook</text>
+  <text x="960" y="210" text-anchor="end" font-family="IBM Plex Sans Arabic, Segoe UI, Tahoma, Arial, sans-serif" font-size="30" fill="#DCE7FF">سوق إلكتروني متعدد التجار لقطاع غزة</text>
 </svg>
