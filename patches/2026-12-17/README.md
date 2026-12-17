@@ -9,11 +9,11 @@ Only `index.html` changes, CSS and one inline style. The inline module script is
 - 44px touch area for market/c/cat chips, the language pill and the "remember me" label (look unchanged).
 
 ## B-gifts (needs the CSP hash changed)
-Everything in A, plus gift packages. A store section whose name contains باقة / باقات / بوكس renders as wide package cards first (contents = one line per item in the product description), then the rest of the goods as before. Product page shows "تحتوي الباقة على". Presets for gift and perfume stores add "باقات الهدايا". English strings added. No database, RPC or payment change: a package is an ordinary product.
+Everything in A, plus gift packages. A store section whose name contains باقة / باقات / بوكس renders as wide package cards first (contents = one line per item in the product description), then the rest of the goods as before. Product page shows "تحتوي الباقة على". Presets for gift and perfume stores add "باقات الهدايا". Photo-less packages use the box illustration. English strings added. No database, RPC or payment change: a package is an ordinary product.
 The inline module script changed, so the CSP header must be updated everywhere it is set:
 
     old: sha256-CMRV5KoV9gboaw6/2RRsshuqZqS7TS5PS0wC1h83D5g=
-    new: sha256-6Kdweb1M8E21M3H8MfDKZmAYs5QNeHkgGOv1c6senqg=
+    new: sha256-0llWoRv8ZdThJg63kPXo/rj50CLHaWnv52uIM888pCk=
 
 Verify after deploy: `curl -sI <site>/ | grep -i content-security` shows the new hash, and the login screen renders.
 

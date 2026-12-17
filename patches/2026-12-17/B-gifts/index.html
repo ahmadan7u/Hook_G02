@@ -395,7 +395,8 @@ const colorDot=(c)=>c?`<span style="display:inline-block;width:11px;height:11px;
 const itemExtra=(x)=>[x.size?'مقاس '+esc(x.size):'',colorDot(x.color),esc(optsText(x))].filter(Boolean).join(' · ')
 const prepText=(st)=>st&&st.prep_minutes?'يتجهز خلال ~'+st.prep_minutes+' د':''
 const JACKET_TINT=[['زيتوني','a_jacket_olive'],['رمادي','a_jacket_grey'],['بني','a_jacket_brown']]
-function artFor(...txt){for(const t of txt.filter(Boolean)){for(const [k,v] of CAT_ART){if(typeof k==='string'?t.includes(k):k.test(t)){if(v==='a_jacket'){for(const [c,a] of JACKET_TINT)if(t.includes(c))return a}return v}}}return 'a_pack'}
+function artFor(...txt){if(isPkg(txt[1]))return 'a_pack'
+ for(const t of txt.filter(Boolean)){for(const [k,v] of CAT_ART){if(typeof k==='string'?t.includes(k):k.test(t)){if(v==='a_jacket'){for(const [c,a] of JACKET_TINT)if(t.includes(c))return a}return v}}}return 'a_pack'}
 function pic(p,size,cat){const url=p&&Array.isArray(p.images)&&p.images[0];
  if(url)return `<img src="${esc(url)}" alt="" loading="lazy" style="width:${Math.round(size*1.15)}px;height:${Math.round(size*1.15)}px;object-fit:contain;display:block;border-radius:12px">`;
  return art(artFor(p&&p.title,p&&p.category,cat),size)}
